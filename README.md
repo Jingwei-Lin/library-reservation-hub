@@ -14,6 +14,8 @@ JUnit 5 · Mockito · Testcontainers · JaCoCo · Vitest · Docker · GitHub Act
 | ![Dashboard with search, genres and library statistics](docs/screenshots/dashboard.png) | ![Book detail page with availability and Reserve Now](docs/screenshots/book-detail.png) |
 | **Reserve a copy** | **My reservations** |
 | ![Reservation dialog with pickup and due dates](docs/screenshots/reserve.png) | ![Reservations table with edit and cancel actions](docs/screenshots/my-reservations.png) |
+| **A copy held from the waiting list** | **Admin panel** |
+| ![Book page with a copy held for the user until a deadline](docs/screenshots/waiting-list-hold.png) | ![Admin book table with shelf and held copies](docs/screenshots/admin-books.png) |
 
 ## Features
 
